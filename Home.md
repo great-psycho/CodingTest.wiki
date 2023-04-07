@@ -40,5 +40,5 @@ word.indexOf("e"); // 1
 word.indexOf("l",4); // 5
 ```
 
-5. 정렬시 내림차순 
+5. 정렬시 내림차순   
 Collection -> Comparator를 활용하는 방안으로 생각
