@@ -42,3 +42,23 @@ word.indexOf("l",4); // 5
 
 5. 정렬시 내림차순   
 Collection -> Comparator를 활용하는 방안으로 생각
+
+6. 입력 방법
+```java
+BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
+
+StringTokenizer st;
+
+String S = br.readLine(); // String 입력
+int N = Integer.parseInt(br.readLine()); // int 입력
+
+st = new StringTokenizer(br.readLine(), " "); // 한줄로 들어온 문자열을 " "기준으로 나누기
+String x0 = st.nextToken()); // 나눈 값을 순차적으로 입력을 받는다.
+String x1 = st.nextToken());
+
+bw.write(N + "\n"); / 출력 줄바꿈은 필수
+
+br.close();
+bw.close();
+```
