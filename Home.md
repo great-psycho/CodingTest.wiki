@@ -41,7 +41,7 @@ word.indexOf("l",4); // 5
 ```
 
 ### 5. 정렬시 내림차순   
-Collection -> Comparator를 활용하는 방안으로 생각
+- Collection -> Comparator를 활용하는 방안으로 생각
 
 ### 6. 입력 방법
 ```java
@@ -63,7 +63,7 @@ br.close();
 bw.close();
 ```
 
-### 7 최대공약수 & 최소공배수
+### 7. 최대공약수 & 최소공배수
 ```java
 int a;
 int b;
@@ -78,3 +78,38 @@ public static int lcm(int a, int b) {
 }
 ```
 
+### 8. DP
+**Top-down (하향식)**
+- 상위 문제를 해결하기 위해 하위 문제를 재귀적으로 호출하여 해결 ( 해결된 문제는 저장한다. - Memoization )
+
+```java
+static int[] dp;
+
+public static int fibo(int n) {
+    if( n==1 || n==2 ) return 1;
+
+    if( dp[n] != 0) retrun dp[n]; // 저장된 값은 출력
+
+    dp[n] = fibo(n-1) + fibo(n-2); // 문제가 해결되면 dp 리스트에 저장
+
+    return dp[n];
+}
+```
+
+**Bottom-up (상향식)**
+- 하위에서 부터 문제를 해결하면서 계산된 문제들의 값을 활용해서 상위 문제를 해결 ( 해결된 문제는 저장한다. - Memoization )
+
+```java
+static int[] dp;
+
+public static int fibo(int n) {
+    dp = new int[n+1]; // 리스트 크기를 n+1로 해야 fibo[n]까지 계산
+    dp[1] = 1;
+    dp[2] = 1;
+    
+    for(int i=3; i<n+1; i++) {
+        dp[i] = dp[i-1] + dp[i-1]; // 하위부터 계산 및 저장
+    }
+    return dp[n];
+}
+```
