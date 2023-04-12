@@ -1,4 +1,4 @@
-### 1. for 문 증감 입력
+## 1. for 문 증감 입력
 
 ```java
 int count = 0;
@@ -7,18 +7,18 @@ for(int k : list){
 }
 ```
 
-### 2. if 문 입력
+## 2. if 문 입력
 ```java
 int k = a<b ? true : false
 ```
 
-### 3. Arrays
+## 3. Arrays
 ```java
 Arrays.copyOf(원본배열, 복사할 길이);
 Arrays.copyOfRange(원본배열, 복사할 시작 인덱스, 복사할 끝 인덱스);
 ```
 
-### 4.0. indexOf()
+## 4.0. indexOf()
 - 찾을 문자의 인덱스를 반환 (Default:0)
 
 ```java
@@ -40,10 +40,10 @@ word.indexOf("e"); // 1
 word.indexOf("l",4); // 5
 ```
 
-### 5. 정렬시 내림차순   
+## 5. 정렬시 내림차순   
 - Collection -> Comparator를 활용하는 방안으로 생각
 
-### 6. 입력 방법
+## 6. 입력 방법
 ```java
 BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
@@ -63,7 +63,7 @@ br.close();
 bw.close();
 ```
 
-### 7. 최대공약수 & 최소공배수
+## 7. 최대공약수 & 최소공배수
 ```java
 int a;
 int b;
@@ -78,8 +78,8 @@ public static int lcm(int a, int b) {
 }
 ```
 
-### 8. DP
-**Top-down (하향식)**
+## 8. DP
+### Top-down (하향식)
 - 상위 문제를 해결하기 위해 하위 문제를 재귀적으로 호출하여 해결 ( 해결된 문제는 저장한다. - Memoization )
 
 ```java
@@ -96,7 +96,7 @@ public static int fibo(int n) {
 }
 ```
 
-**Bottom-up (상향식)**
+### Bottom-up (상향식)
 - 하위에서 부터 문제를 해결하면서 계산된 문제들의 값을 활용해서 상위 문제를 해결 ( 해결된 문제는 저장한다. - Memoization )
 
 ```java
