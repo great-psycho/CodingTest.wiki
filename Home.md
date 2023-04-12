@@ -18,7 +18,7 @@ Arrays.copyOf(원본배열, 복사할 길이);
 Arrays.copyOfRange(원본배열, 복사할 시작 인덱스, 복사할 끝 인덱스);
 ```
 
-## 4.0. indexOf()
+## 4. indexOf()
 - 찾을 문자의 인덱스를 반환 (Default:0)
 
 ```java
@@ -29,7 +29,7 @@ word.indexOf("e"); // 1
 word.indexOf("l",4); // 5
 ```
 
-### 4.1. lastIndexOf()
+### + lastIndexOf()
 - 뒤에서 부터 문자를 찾아 해당 인덱스를 반환
 
 ```java
