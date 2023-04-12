@@ -80,7 +80,7 @@ public static int lcm(int a, int b) {
 
 ## 8. DP
 ### Top-down (하향식)
-- 상위 문제를 해결하기 위해 하위 문제를 재귀적으로 호출하여 해결 ( 해결된 문제는 저장한다. - Memoization )
+- 상위 문제를 해결하기 위해 하위 문제를 재귀적으로 호출하여 해결 ( 해결된 문제는 저장한다. - Memoization or Caching)
 
 ```java
 static int[] dp;
@@ -97,7 +97,7 @@ public static int fibo(int n) {
 ```
 
 ### Bottom-up (상향식)
-- 하위에서 부터 문제를 해결하면서 계산된 문제들의 값을 활용해서 상위 문제를 해결 ( 해결된 문제는 저장한다. - Memoization )
+- 하위에서 부터 문제를 해결하면서 계산된 문제들의 값을 활용해서 상위 문제를 해결 ( 해결된 문제는 저장한다. - Memoization or Caching )
 
 ```java
 static int[] dp;
