@@ -113,3 +113,14 @@ public static int fibo(int n) {
     return dp[n];
 }
 ```
+
+## 9. Graph
+### 인접행렬
+<img src="https://user-images.githubusercontent.com/90807141/231555004-c3bfed82-bc32-4254-b63c-2e9a3b11474c.png" width="40%">
+
+### 인접리스트
+<img src="https://user-images.githubusercontent.com/90807141/231555531-2e71849b-dd53-4c5c-87be-0adad9da97ca.png" width="40%">
+
+## 10. DFS (깊이우선탐색)
+### 특징. 
+- 정점을 방문시 아직 방문하지 않는 정점을 찾아 재귀적으로 실행
